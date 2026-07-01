@@ -1,0 +1,177 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #fff9c4, #f8bbd0, #bbdefb);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+header{
+   padding: 20px; 
+
+}
+header h1 {
+  color: purple;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+header p {
+  color: green;
+}
+
+.filters {
+  margin: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  min-width: 120px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+button:hover{
+  background-color: purple;
+  color: white;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  aspect-ratio: 16/9;
+}
+
+.card h3 {
+  color: deeppink;
+}
+
+.card p {
+  color: purple;
+}
+
+/* NOTES CONTAINER */
+.notes-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+/* EACH NOTE BOX */
+.note-box {
+    background: rgba(255, 255, 255, 0.35);
+    padding: 25px;
+    width: min(90%, 320px);
+    border-radius: 18px;
+    border-width: thick;
+    border-style: double;
+    border-color: rgb(255, 0, 255);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    backdrop-filter: blur(5px);
+    transition: transform 0.3s ease;
+}
+
+.note-box:hover {
+    transform: translateY(-5px);
+}
+
+/* HEADINGS */
+.note-box h2 {
+    font-size: 36px;
+    color: #111;
+    margin-bottom: 15px;
+}
+
+/* PARAGRAPH TEXT */
+.note-box p {
+    font-size: 22px;
+    color: #333;
+}
+
+.menu,
+.notes-container,
+.filters {
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.welcome {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.4);
+    border: 3px double rgb(255, 0, 255);
+    border-radius: 18px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.welcome h2 {
+    color: purple;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #333;
+    font-size: 20px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+
+@media (max-width: 768px) {
+
+  .menu{
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px,1fr));
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  .card img {
+    height: 180px;
+  }
+
+  button {
+    width: 100%;
+    max-width: 300px;
+  }
+
+}
